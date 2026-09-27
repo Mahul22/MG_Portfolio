@@ -18,8 +18,8 @@ html{scroll-behavior:smooth;font-size:16px}
   --text:#FAF8FF;
   --text2:#B3AFD0;
   --text3:#6A6590;
-  --violet:#8B6CFF;
-  --violet2:#B49CFF;
+  --violet:#D4AF37; /* gold */
+  --violet2:#FFD66B; /* light gold */
   --pink:#FF4FA3;
   --amber:#FFB454;
   --cyan:#4FD8E8;
@@ -94,7 +94,7 @@ nav{
   background:linear-gradient(135deg,var(--violet),var(--pink));
   color:#fff;text-decoration:none;font-size:13px;font-weight:600;
   letter-spacing:0.05em;border-radius:8px;
-  box-shadow:0 8px 28px rgba(139,108,255,0.35);
+  box-shadow:0 8px 28px rgba(212,175,55,0.18);
   transition:transform .25s,box-shadow .25s;
 }
 .btn-p:hover{transform:translateY(-3px);box-shadow:0 14px 40px rgba(255,79,163,0.4)}
@@ -164,7 +164,7 @@ nav{
 }
 .proj-card::after{
   content:'';position:absolute;inset:0;opacity:0;transition:opacity .4s;
-  background:radial-gradient(500px circle at var(--mx,50%) var(--my,50%),rgba(139,108,255,0.1),transparent 45%);
+  background:radial-gradient(500px circle at var(--mx,50%) var(--my,50%),rgba(212,175,55,0.08),transparent 45%);
 }
 .proj-card:hover::after{opacity:1}
 .proj-card:hover{transform:translateY(-4px);border-color:var(--line2)}
@@ -223,7 +223,7 @@ nav{
 .ach-item:hover{border-color:var(--line2);transform:translateX(4px)}
 .ach-num{
   width:34px;height:34px;flex-shrink:0;border-radius:8px;
-  background:linear-gradient(135deg,rgba(139,108,255,0.25),rgba(255,79,163,0.2));
+  background:linear-gradient(135deg,rgba(212,175,55,0.18),rgba(255,79,163,0.12));
   display:flex;align-items:center;justify-content:center;
   font-family:'Instrument Serif',serif;font-size:15px;font-style:italic;color:var(--text);
 }
@@ -254,7 +254,7 @@ nav{
   font-size:13px;font-weight:400;color:var(--text);text-decoration:none;letter-spacing:0.02em;
   transition:border-color .25s,background .25s,transform .25s;
 }
-.contact-chip:hover{border-color:var(--violet2);background:rgba(139,108,255,0.08);transform:translateX(4px)}
+.contact-chip:hover{border-color:var(--violet2);background:rgba(212,175,55,0.06);transform:translateX(4px)}
 .contact-chip span{color:var(--text3);font-size:10px;letter-spacing:0.14em;text-transform:uppercase}
 
 /* ── FOOTER ── */
@@ -320,6 +320,7 @@ footer{
     <div class="hero-btns">
       <a href="#projects" class="btn-p">View Projects</a>
       <a href="#contact" class="btn-s">Get in Touch</a>
+      <a href="https://drive.google.com/file/d/1go5yLgoMOwTJs1iHQkjJ5SA4gnH3ZUN4/view?usp=sharing" class="btn-s" download>Take a look at the CV</a>
     </div>
   </div>
 
@@ -498,7 +499,7 @@ footer{
   <div class="contact-card reveal">
     <h2 class="contact-heading">Open to new<br><em>opportunities.</em></h2>
     <div>
-      <p class="contact-body">I'm interested in software engineering roles, data and AI engineering challenges, and research-adjacent problems. I reply quickly — feel free to reach out.</p>
+      <p class="contact-body">I'm interested in software engineering roles, data and AI engineering challenges, and research-adjacent problems. I reply quickly; so feel free to reach out.</p>
       <div class="contact-chips">
         <a href="mailto:mahul2203@gmail.com" class="contact-chip">Connect via Email<span>Email</span></a>
         <a href="https://github.com/Mahul22" target="_blank" class="contact-chip">Github Contributions<span>GitHub</span></a>
@@ -513,6 +514,21 @@ footer{
 </footer>
 
 </main>
+
+<!-- Chat widget -->
+<div id="chat-widget" aria-hidden="false">
+  <button id="chat-toggle" aria-label="Open chat">
+    <img id="chat-icon" src="assets/chatbot.png" alt="chat" onerror="(function(el){el.style.display='none';var b=el.parentElement; b.classList.add('fallback'); b.textContent='💬'; b.style.fontSize='20px'; b.style.lineHeight='1';})();"/>
+  </button>
+  <div id="chat-panel" role="dialog" aria-label="Site chat">
+    <div id="chat-header">Ask me anything <button id="chat-close" aria-label="Close chat">✕</button></div>
+    <div id="chat-messages" aria-live="polite"></div>
+    <form id="chat-form">
+      <input id="chat-input" placeholder="Type your question..." autocomplete="off" />
+      <button type="submit">Send</button>
+    </form>
+  </div>
+</div>
 
 <script>
 /* ═══════════════════════════════════════════════
@@ -543,11 +559,11 @@ footer{
 
     // Nebula blobs spread across full page height, vivid violet/pink/amber/cyan
     nebulas = [
-      {xr:0.12,yr:0.06, rx:340, ry:280, col:'139,108,255', a:0.16, sp:0.15, ph:0},
+      {xr:0.12,yr:0.06, rx:340, ry:280, col:'212,175,55', a:0.16, sp:0.15, ph:0},
       {xr:0.85,yr:0.18, rx:380, ry:300, col:'255,79,163',  a:0.13, sp:0.12, ph:1.4},
       {xr:0.55,yr:0.42, rx:420, ry:340, col:'255,180,84',  a:0.10, sp:0.10, ph:2.8},
       {xr:0.2, yr:0.58, rx:360, ry:300, col:'79,216,232',  a:0.09, sp:0.13, ph:4.1},
-      {xr:0.78,yr:0.72, rx:400, ry:320, col:'139,108,255', a:0.14, sp:0.11, ph:0.7},
+      {xr:0.78,yr:0.72, rx:400, ry:320, col:'212,175,55', a:0.14, sp:0.11, ph:0.7},
       {xr:0.35,yr:0.88, rx:380, ry:300, col:'255,79,163',  a:0.12, sp:0.14, ph:3.3},
       {xr:0.9, yr:0.95, rx:340, ry:280, col:'255,180,84',  a:0.1,  sp:0.09, ph:5.0},
     ].map(n => ({...n, x:n.xr*W, y:n.yr*pageH}));
@@ -556,7 +572,7 @@ footer{
     starsMid = Array.from({length:180}, () => ({x:r(0,W), y:r(0,pageH), s:r(0.6,1.4), a:r(0.25,0.7), sp:r(0.3,0.9), ph:r(0,7), depth:0.5,
       col: Math.random()<0.15?'179,156,255':(Math.random()<0.1?'255,180,150':'255,255,255')}));
     starsNear = Array.from({length:90}, () => ({x:r(0,W), y:r(0,pageH), s:r(1.1,2.2), a:r(0.4,0.9), sp:r(0.4,1.1), ph:r(0,7), depth:0.85,
-      col: Math.random()<0.2?'255,79,163':(Math.random()<0.15?'139,108,255':'255,255,255')}));
+      col: Math.random()<0.2?'255,79,163':(Math.random()<0.15?'212,175,55':'255,255,255')}));
   }
 
   let t=0;
@@ -616,7 +632,7 @@ footer{
       const m=Math.hypot(s.vx,s.vy), dx=s.vx/m, dy=s.vy/m;
       const g=cx.createLinearGradient(s.x,s.y,s.x-dx*s.len,s.y-dy*s.len);
       g.addColorStop(0, `rgba(255,255,255,${s.a})`);
-      g.addColorStop(1, 'rgba(139,108,255,0)');
+      g.addColorStop(1, 'rgba(212,175,55,0)');
       cx.strokeStyle=g; cx.lineWidth=1.4; cx.globalAlpha=1;
       cx.beginPath(); cx.moveTo(s.x,s.y); cx.lineTo(s.x-dx*s.len, s.y-dy*s.len); cx.stroke();
       s.x+=s.vx; s.y+=s.vy; s.a-=s.fade;
@@ -659,5 +675,55 @@ window.addEventListener('scroll', ()=>{
   links.forEach(a=>{ a.style.color = a.getAttribute('href')==='#'+cur ? 'var(--violet2)' : ''; });
 }, {passive:true});
 </script>
+
+<script>
+// Chat widget behavior
+;(function(){
+  const toggle = document.getElementById('chat-toggle');
+  const panel = document.getElementById('chat-panel');
+  const closeBtn = document.getElementById('chat-close');
+  const form = document.getElementById('chat-form');
+  const input = document.getElementById('chat-input');
+  const messages = document.getElementById('chat-messages');
+
+  function appendMsg(cls, text){
+    const d = document.createElement('div'); d.className = 'chat-msg '+cls; d.textContent = text; messages.appendChild(d); messages.scrollTop = messages.scrollHeight;
+  }
+
+  toggle.addEventListener('click', ()=> panel.classList.toggle('open'));
+  closeBtn.addEventListener('click', ()=> panel.classList.remove('open'));
+
+  form.addEventListener('submit', async (e)=>{
+    e.preventDefault();
+    const q = input.value.trim(); if(!q) return;
+    appendMsg('user', q); input.value=''; appendMsg('agent','...');
+    try{
+      const res = await fetch('/api/chat', {method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question:q})});
+      const data = await res.json();
+      const last = messages.querySelector('.agent:last-child');
+      if(data.answer){ if(last) last.textContent = data.answer; else appendMsg('agent', data.answer); }
+      else if(data.error){ if(last) last.textContent = 'Error: '+data.error; else appendMsg('agent', 'Error: '+data.error); }
+    }catch(err){ const last = messages.querySelector('.agent:last-child'); if(last) last.textContent = 'Network error'; else appendMsg('agent','Network error'); }
+  });
+})();
+</script>
+
+<style>
+/* Chat widget styles */
+#chat-widget{position:fixed;right:20px;bottom:24px;z-index:9999;font-family:Inter,Arial,sans-serif}
+#chat-toggle{width:56px;height:56px;border-radius:999px;border:none;background:linear-gradient(135deg,var(--violet),var(--pink));color:white;font-size:20px;cursor:pointer}
+#chat-toggle{width:56px;height:56px;border-radius:999px;border:none;background:linear-gradient(135deg,var(--violet),var(--pink));color:white;font-size:20px;cursor:pointer;display:flex;align-items:center;justify-content:center}
+#chat-icon{width:34px;height:34px;border-radius:8px}
+#chat-panel{width:340px;height:420px;background:var(--glass-strong);backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:12px;padding:8px;box-shadow:0 8px 32px rgba(0,0,0,0.5);display:flex;flex-direction:column;overflow:hidden;margin-top:8px;display:none}
+#chat-panel.open{display:flex}
+#chat-header{font-weight:600;padding:10px 12px;border-bottom:1px solid rgba(255,255,255,0.04);display:flex;justify-content:space-between;align-items:center}
+#chat-messages{flex:1;overflow:auto;padding:12px;display:flex;flex-direction:column;gap:8px}
+.chat-msg{background:rgba(255,255,255,0.03);padding:10px 12px;border-radius:10px;max-width:86%}
+.chat-msg.user{align-self:flex-end;background:linear-gradient(135deg,var(--violet2),var(--pink));color:#fff}
+.chat-msg.agent{align-self:flex-start;background:rgba(255,255,255,0.02);color:var(--text2)}
+#chat-form{display:flex;padding:8px;border-top:1px solid rgba(255,255,255,0.03)}
+#chat-input{flex:1;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--text);outline:none}
+#chat-form button{margin-left:8px;padding:10px 12px;border-radius:8px;border:none;background:var(--violet2);color:#fff}
+</style>
 </body>
 </html>

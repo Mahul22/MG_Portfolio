@@ -1,0 +1,235 @@
+{
+  "exact": {
+    "Who are you?": "I'm your personal assistant. I can tell you about Mahul's background, education, professional experience, technical skills, projects, achievements, and portfolio. What do you want to know?",
+
+    "What can you tell me?": "I can tell you about Mahul's professional experience, education, technical skills, projects, backend and data engineering experience, AI projects, technologies he works with, and his work at Maersk. What would you like to know?",
+
+    "What's your name?": "I'm your personal assistant. I'm here to help you learn more about Mahul, his work, his projects, and his technical background.",
+
+    "Who is Mahul?": "Mahul Gupta is an Associate Software Engineer at Maersk with experience in backend development, data engineering, scalable applications, REST APIs, distributed data processing, and AI-powered applications. His technical background includes Java, Spring Boot, Python, PostgreSQL, Databricks, Spark, PySpark, REST APIs, microservices, and several AI technologies.",
+
+    "Who is Mahul Gupta?": "Mahul Gupta is an Associate Software Engineer at Maersk with a strong background in backend development, data engineering, scalable systems, REST APIs, distributed data processing, and AI-powered applications. He completed his B.Tech in Computer Science and Engineering from IEM Kolkata with a CGPA of 9.79 out of 10.0. His technical stack includes Java, Spring Boot, Python, PostgreSQL, Databricks, Spark, PySpark, Delta Lake, REST APIs, microservices, and AI technologies.",
+
+    "Who is Mahuk?": "Mahuk Gupta is Mahul Gupta — I assume that was a typo. Mahul is an Associate Software Engineer at Maersk with experience in backend development, data engineering, REST APIs, Databricks, Spark, PySpark, AI applications, and scalable systems.",
+
+    "Tell me about Mahul Gupta": "Mahul Gupta is an Associate Software Engineer at Maersk with a strong background in backend development, data engineering, scalable systems, REST APIs, distributed data processing, and AI-powered applications. He completed his B.Tech in Computer Science and Engineering from IEM Kolkata with a CGPA of 9.79 out of 10.0. His technical stack includes Java, Spring Boot, Python, PostgreSQL, Databricks, Spark, PySpark, Delta Lake, REST APIs, microservices, and AI technologies such as OpenAI, RAG, vector embeddings, and AI agents. At Maersk, he works on large-scale logistics and supply-chain data, backend services, data pipelines, API integrations, and AI-powered workflows. His projects include an AI-powered student admission helpdesk, an Avatar Chat application, and a Movie Recommender System.",
+
+    "Tell me about Mahul": "Mahul Gupta is an Associate Software Engineer at Maersk with a strong background in backend development, data engineering, scalable systems, REST APIs, distributed data processing, and AI-powered applications. He completed his B.Tech in Computer Science and Engineering from IEM Kolkata with a CGPA of 9.79 out of 10.0. His technical stack includes Java, Spring Boot, Python, PostgreSQL, Databricks, Spark, PySpark, Delta Lake, REST APIs, microservices, and AI technologies. At Maersk, he works on large-scale logistics and supply-chain data, backend services, data pipelines, API integrations, and AI-powered workflows.",
+
+    "Tell me about Mahuk": "Mahuk Gupta is Mahul Gupta — I assume that was a typo. Mahul is an Associate Software Engineer at Maersk with experience in backend development, data engineering, REST APIs, Databricks, Spark, PySpark, AI applications, and scalable systems. He completed his B.Tech in Computer Science and Engineering from IEM Kolkata with a CGPA of 9.79 out of 10.0.",
+
+    "What does Mahul do?": "Mahul is an Associate Software Engineer at Maersk. His work involves building and maintaining scalable backend applications, REST APIs, data pipelines, and integrations. He also works with Databricks, Spark, PySpark, Delta Lake, and large-scale logistics and supply-chain data.",
+
+    "What is Mahul's current role?": "Mahul is currently an Associate Software Engineer at Maersk in Bangalore. His work includes backend application development, REST APIs, data engineering, distributed data processing, API integrations, and AI-powered workflow automation.",
+
+    "Where does Mahul work?": "Mahul currently works at Maersk as an Associate Software Engineer in Bangalore.",
+
+    "What company does Mahul work for?": "Mahul currently works at Maersk as an Associate Software Engineer.",
+
+    "Is Mahul a student?": "Mahul's B.Tech program in Computer Science and Engineering at IEM Kolkata ran from 2022 to 2026. His current professional role is Associate Software Engineer at Maersk.",
+
+    "What did Mahul study?": "Mahul studied Computer Science and Engineering and completed his B.Tech at IEM Kolkata. His CV lists a CGPA of 9.79 out of 10.0.",
+
+    "Where did Mahul study?": "Mahul studied Computer Science and Engineering at IEM Kolkata.",
+
+    "What is Mahul's degree?": "Mahul holds a B.Tech in Computer Science and Engineering from IEM Kolkata.",
+
+    "What is Mahul's CGPA?": "Mahul's CV lists a CGPA of 9.79 out of 10.0 for his B.Tech in Computer Science and Engineering at IEM Kolkata.",
+
+    "Tell me about Mahul's education": "Mahul pursued a B.Tech in Computer Science and Engineering at IEM Kolkata from 2022 to 2026. He graduated with a CGPA of 9.79 out of 10.0.",
+
+    "Tell me about Mahul's experience": "Mahul currently works as an Associate Software Engineer at Maersk. His work focuses on scalable backend applications, REST APIs, data engineering, distributed data processing, and service integrations. At Maersk, he has designed and maintained Databricks-based data pipelines processing more than 100 GB of operational logistics data daily. He has also optimized Spark workloads, built REST APIs, developed asynchronous AI-powered validation workflows, and integrated services using a microservices-based approach.",
+
+    "How much professional experience does Mahul have?": "Mahul's current professional experience is at Maersk, where he works as an Associate Software Engineer. His CV focuses on his current Maersk role and the engineering work he has delivered there.",
+
+    "What has Mahul worked on at Maersk?": "At Maersk, Mahul has worked on large-scale data pipelines, backend APIs, AI-powered validation workflows, and cross-product service integrations. His data engineering work uses Databricks, Delta Lake, Spark SQL, and PySpark to process more than 100 GB of daily operational data across shipment, vendor, and cost datasets. He has also worked on API validation, pagination, filtering, error handling, asynchronous processing, and microservices-based integrations.",
+
+    "What kind of engineer is Mahul?": "Mahul is primarily a software engineer focused on backend development, data engineering, scalable systems, APIs, and distributed data processing. He also has hands-on experience building AI-powered applications and integrating AI services into software systems.",
+
+    "What are Mahul's main technical strengths?": "Mahul's main technical strengths include backend development, REST API development, scalable data processing, data pipelines, distributed systems, API integration, debugging, performance optimization, and modular software design. His CV specifically highlights Java, Spring Boot, Python, PostgreSQL, Databricks, Spark, PySpark, REST APIs, microservices, and cloud technologies.",
+
+    "What programming languages does Mahul know?": "Mahul's CV lists Java, Python, C#, JavaScript, SQL, HTML, and CSS. His professional experience particularly emphasizes Java, Python, and SQL.",
+
+    "Does Mahul know Java?": "Yes. Java is one of Mahul's core programming languages. His professional profile focuses on backend engineering, and his technical stack includes Spring Boot, REST APIs, microservices, OOP, dependency injection, and design patterns.",
+
+    "Does Mahul know Python?": "Yes. Mahul uses Python in both professional and project work. His CV shows Python experience in data engineering, AI applications, Streamlit applications, PySpark, and machine-learning projects.",
+
+    "Does Mahul know SQL?": "Yes. SQL is part of Mahul's technical skill set. He has experience with PostgreSQL, SQL Server, MySQL, and SQLite.",
+
+    "Does Mahul know Spring Boot?": "Yes. Spring Boot is one of Mahul's primary backend frameworks. His backend experience includes REST APIs, microservices, dependency injection, OOP, MVC, and design patterns.",
+
+    "Does Mahul know Python AI development?": "Yes. Mahul has built multiple AI-related applications using Python. His projects include an automated student-admission helpdesk using OpenAI, ChromaDB, Streamlit, and SQLite, as well as an avatar conversation application using OpenAI GPT-3.5 and the D-ID API.",
+
+    "Does Mahul know data engineering?": "Yes. Data engineering is a significant part of Mahul's professional experience. At Maersk, he has designed and maintained Databricks data pipelines using Delta Lake, Spark SQL, and PySpark, processing more than 100 GB of operational data daily.",
+
+    "What data technologies does Mahul use?": "Mahul's CV lists Azure Databricks, Spark, PySpark, Delta Lake, SQL, PostgreSQL, and related data-processing technologies. His professional work involves large-scale logistics and supply-chain datasets.",
+
+    "What cloud technologies does Mahul know?": "Mahul's CV lists Azure and Azure Databricks under Cloud & DevOps. He also has experience with Docker, Git, GitHub Actions, and CI/CD.",
+
+    "What databases does Mahul know?": "Mahul's CV lists PostgreSQL, SQL Server, MySQL, MongoDB, and SQLite.",
+
+    "What backend technologies does Mahul know?": "Mahul's backend stack includes Java, Spring Boot, .NET Core, ASP.NET MVC, React.js, Node.js, FastAPI, REST APIs, microservices, OOP, MVC, dependency injection, and design patterns.",
+
+    "What frameworks does Mahul know?": "Mahul's CV lists Spring Boot, .NET Core, ASP.NET MVC, React.js, Node.js, and FastAPI.",
+
+    "What DevOps technologies does Mahul know?": "Mahul's CV lists Azure, Azure Databricks, Docker, Git, GitHub Actions, and CI/CD.",
+
+    "What engineering practices does Mahul follow?": "Mahul's CV lists SDLC, Agile, SOLID principles, unit testing, debugging, root cause analysis, performance optimization, and technical documentation.",
+
+    "What is Mahul's approach to software engineering?": "Mahul's professional summary emphasizes scalable system design, strong computer science fundamentals, modular design, debugging, reliability, and performance optimization. His experience reflects this through backend APIs, large-scale data pipelines, service integrations, and production-oriented applications.",
+
+    "Tell me about Mahul's projects": "Mahul's CV includes three major projects: Automated Helpdesk Support for Student Admission, Avatar Chat, and Movie Recommender System. These projects demonstrate experience across AI applications, RAG, API integrations, recommendation systems, full-stack development, machine learning, and backend optimization.",
+
+    "What is Mahul's admission helpdesk project?": "The Automated Helpdesk Support for Student Admission is a full-stack AI application built using Python, Streamlit, OpenAI, SQLite, and ChromaDB. It automates admission workflows and uses modular AI agents for eligibility verification, document validation, and policy-based query resolution. The project also implements Retrieval-Augmented Generation using vector embeddings and contextual retrieval, with response times maintained under 5 seconds.",
+
+    "Tell me about the admission helpdesk project": "Mahul designed an AI-powered admission support application that automates repetitive admission workflows. It uses Python, Streamlit, OpenAI, SQLite, and ChromaDB. The application contains modular AI agents for eligibility verification, document validation, and policy-based question answering. It also uses RAG with vector embeddings and contextual retrieval to improve response accuracy. According to the CV, the system automated approximately 75% of repetitive admission support requests.",
+
+    "What is RAG?": "In Mahul's admission helpdesk project, RAG stands for Retrieval-Augmented Generation. The application uses vector embeddings and contextual retrieval to retrieve relevant information before generating a response. This was designed to improve response accuracy while keeping response times under 5 seconds.",
+
+    "What is Mahul's Avatar Chat project?": "Avatar Chat is a multimodal AI application built using Python, Streamlit, OpenAI GPT-3.5, and the D-ID API. Mahul integrated third-party APIs to enable real-time avatar-based conversations. The project includes retry mechanisms, error handling, and asynchronous request management, and the CV states that backend optimization reduced end-to-end latency by approximately 60%.",
+
+    "Tell me about the Movie Recommender System": "Mahul built a movie recommendation system using Python, LightFM, Streamlit, and Scikit-learn. The system combines collaborative filtering and content-based filtering to generate recommendations. He used cosine similarity and feature engineering to improve recommendation relevance and used hybrid recommendation strategies to address cold-start problems.",
+
+    "What AI projects has Mahul built?": "Mahul's CV includes an Automated Helpdesk Support system and an Avatar Chat application. The helpdesk project uses OpenAI, ChromaDB, RAG, vector embeddings, and modular AI agents. The Avatar Chat project integrates OpenAI GPT-3.5 with the D-ID API for real-time avatar-based conversations.",
+
+    "What machine learning project has Mahul built?": "Mahul built a Movie Recommender System using LightFM and Scikit-learn. It combines collaborative and content-based filtering, uses cosine similarity and feature engineering, and applies hybrid recommendation strategies to improve recommendation quality and mitigate cold-start problems.",
+
+    "Has Mahul worked with APIs?": "Yes. API development and integration are major parts of Mahul's experience. His Maersk work includes RESTful APIs with request validation, pagination, filtering, and error handling. He has also built cross-product REST API integrations and integrated third-party APIs in his AI projects.",
+
+    "Has Mahul worked with microservices?": "Yes. Mahul's CV lists microservices as a backend skill, and his Maersk experience includes cross-product REST API integration using a microservices-based approach to promote service reuse and accelerate product delivery.",
+
+    "Has Mahul worked with large-scale data?": "Yes. At Maersk, Mahul has worked on data pipelines processing more than 100 GB of operational data daily across shipment, vendor, and cost datasets.",
+
+    "How much data has Mahul worked with?": "Mahul's Maersk experience includes data pipelines processing more than 100 GB of daily operational data across shipment, vendor, and cost datasets.",
+
+    "How did Mahul improve pipeline performance?": "Mahul improved pipeline performance by approximately 35% by optimizing Spark transformations and migrating legacy CSV workloads to Delta Lake. According to his CV, this also helped reduce query latency and compute costs.",
+
+    "What is Mahul's biggest performance improvement?": "His CV highlights approximately 35% improvement in data pipeline performance through Spark transformation optimization and migration from legacy CSV workloads to Delta Lake. His Avatar Chat project also achieved approximately 60% lower end-to-end latency through backend optimization and efficient API orchestration.",
+
+    "What is Mahul's experience with Databricks?": "Mahul has professional experience building and maintaining Databricks-based data pipelines using Delta Lake, Spark SQL, and PySpark. These pipelines support logistics and supply-chain analytics and process more than 100 GB of operational data daily.",
+
+    "What is Delta Lake?": "In Mahul's professional work, Delta Lake is used as part of Databricks-based data pipelines. His CV specifically mentions migrating legacy CSV workloads to Delta Lake as part of a performance optimization that improved pipeline performance by approximately 35%.",
+
+    "What is Mahul's experience with Spark?": "Mahul has professional experience with Spark and PySpark. He has optimized Spark transformations and built Databricks data pipelines using Spark SQL and PySpark to process more than 100 GB of daily operational data.",
+
+    "What makes Mahul's projects interesting?": "Mahul's projects cover several areas of modern software engineering: AI agents and RAG, third-party API integration, full-stack development, recommendation systems, machine learning, backend optimization, and scalable data processing.",
+
+    "What are Mahul's software engineering practices?": "Mahul's CV lists SDLC, Agile, SOLID principles, unit testing, debugging, root cause analysis, performance optimization, and technical documentation as part of his engineering practices.",
+
+    "Does Mahul know Git?": "Yes. Git is part of Mahul's Cloud & DevOps skill set, along with GitHub Actions and CI/CD.",
+
+    "Does Mahul know Docker?": "Yes. Docker is listed in Mahul's Cloud & DevOps skills.",
+
+    "Does Mahul know React?": "Yes. React.js is listed among Mahul's frameworks and technologies.",
+
+    "Does Mahul know Node.js?": "Yes. Node.js is listed among Mahul's frameworks and technologies.",
+
+    "Does Mahul know .NET?": "Yes. Mahul's CV lists C#, .NET Core, and ASP.NET MVC among his technical skills.",
+
+    "Can Mahul build full-stack applications?": "Yes. Mahul has experience with both backend and frontend technologies. His skills include React.js, Node.js, HTML, and CSS, while his backend stack includes Java, Spring Boot, Python, REST APIs, .NET technologies, and databases. His Automated Helpdesk Support project was also built as a full-stack application.",
+
+    "Can Mahul build AI applications?": "Yes. Mahul has built AI applications involving OpenAI, RAG, vector embeddings, modular AI agents, third-party AI APIs, and real-time avatar conversations.",
+
+    "Can Mahul build backend systems?": "Yes. Backend engineering is a major part of Mahul's professional profile. He has experience building RESTful APIs, microservices, data-processing systems, service integrations, and production-oriented applications.",
+
+    "Can Mahul work with databases?": "Yes. Mahul has experience with PostgreSQL, SQL Server, MySQL, MongoDB, and SQLite.",
+
+    "Can Mahul work on scalable systems?": "Yes. Scalability is a major theme in Mahul's professional experience. His CV describes scalable backend applications, large-scale data pipelines processing more than 100 GB daily, distributed data processing, and microservices-based integrations.",
+
+    "What is Mahul's GitHub?": "Mahul's GitHub profile is linked from his CV and portfolio. Please use the GitHub link provided on the portfolio website to access his repositories.",
+
+    "What is Mahul's LinkedIn?": "Mahul's LinkedIn profile is linked from his CV and portfolio. Please use the LinkedIn link provided on the portfolio website.",
+
+    "Where can I see Mahul's projects?": "You can explore Mahul's projects through the Projects section of his portfolio. His CV includes projects covering AI applications, RAG, avatar-based conversations, recommendation systems, and machine learning.",
+
+    "Where can I find Mahul's resume?": "Mahul's resume is available through the portfolio website. You can also contact him through the email listed on the website.",
+
+    "How can I contact Mahul?": "You can contact Mahul through the email listed on his portfolio: mahul2203@gmail.com.",
+
+    "What is Mahul's email?": "Mahul's email address is mahul2203@gmail.com.",
+
+    "Is Mahul available for opportunities?": "For information about Mahul's availability, current opportunities, or collaboration, please contact him directly through the email provided on his portfolio.",
+
+    "Can I hire Mahul?": "For hiring or professional opportunities, please contact Mahul directly through the email listed on his portfolio.",
+
+    "Can I collaborate with Mahul?": "Yes, you can reach out to Mahul through the contact information on his portfolio to discuss potential collaboration.",
+
+    "What is Mahul passionate about?": "Mahul's professional summary highlights his interest in solving complex engineering problems using strong computer science fundamentals and scalable system design principles. His experience also demonstrates an interest in AI, data engineering, backend systems, and performance optimization."
+  },
+
+  "patterns": {
+    "tell.*about.*(mahul|mahuk)|about.*(mahul|mahuk)": "Mahul Gupta is an Associate Software Engineer at Maersk with a strong background in backend development, data engineering, scalable systems, REST APIs, distributed data processing, and AI-powered applications. He completed his B.Tech in Computer Science and Engineering from IEM Kolkata with a CGPA of 9.79 out of 10.0. His technical stack includes Java, Spring Boot, Python, PostgreSQL, Databricks, Spark, PySpark, Delta Lake, REST APIs, microservices, and AI technologies. At Maersk, he works on large-scale logistics and supply-chain data, backend services, data pipelines, API integrations, and AI-powered workflows.",
+
+    "how.*contact|contact.*(mahul|you)|reach.*(mahul|you)": "You can contact Mahul via email at mahul2203@gmail.com. For professional opportunities, collaboration, or other inquiries, email is the best contact method listed on his portfolio.",
+
+    "resume|cv|curriculum vitae": "Mahul's resume is available through the portfolio website. It covers his professional experience at Maersk, education, technical skills, and projects. You can also contact him at mahul2203@gmail.com if you need a copy.",
+
+    "portfolio|projects|work.*sample|github": "You can explore Mahul's portfolio and projects through the website. His projects include an AI-powered admission helpdesk, an avatar conversation application, and a movie recommendation system.",
+
+    "experience|work.*experience|professional.*background|career": "Mahul currently works as an Associate Software Engineer at Maersk. His experience includes backend development, REST APIs, Databricks data pipelines, Spark/PySpark, AI-powered validation workflows, and cross-product API integrations.",
+
+    "education|degree|college|university|study|studied": "Mahul studied Computer Science and Engineering at IEM Kolkata from 2022 to 2026 and graduated with a CGPA of 9.79/10.0.",
+
+    "maersk|associate.*software.*engineer|current.*job|current.*role": "Mahul currently works as an Associate Software Engineer at Maersk in Bangalore. His work includes backend systems, REST APIs, large-scale data pipelines, Databricks, Spark, PySpark, AI-powered validation, and service integrations.",
+
+    "skill|technology|tech.*stack|technical.*stack": "Mahul's technical stack includes Java, Python, C#, JavaScript, SQL, HTML, CSS, Spring Boot, .NET Core, ASP.NET MVC, React.js, Node.js, FastAPI, REST APIs, microservices, PostgreSQL, SQL Server, MySQL, MongoDB, SQLite, Azure, Azure Databricks, Docker, Git, and GitHub Actions.",
+
+    "java|spring.*boot|backend": "Mahul has a strong backend development profile involving Java, Spring Boot, REST APIs, microservices, OOP, dependency injection, design patterns, and database technologies.",
+
+    "python|pyspark|spark|databricks|data.*engineering|data.*pipeline": "Mahul has professional experience in data engineering using Databricks, Delta Lake, Spark SQL, and PySpark. His pipelines process more than 100 GB of daily operational logistics data.",
+
+    "ai|artificial.*intelligence|genai|llm|openai|agent|rag": "Mahul has built AI-powered applications using OpenAI, RAG, vector embeddings, ChromaDB, modular AI agents, and third-party AI APIs. His projects include an automated admission helpdesk and an avatar conversation application.",
+
+    "project|projects": "Mahul's CV includes three main projects: Automated Helpdesk Support for Student Admission, Avatar Chat, and Movie Recommender System. Ask me about any of them and I can explain the technologies, architecture, and results.",
+
+    "admission.*helpdesk|student.*admission|helpdesk": "Mahul built an AI-powered student admission helpdesk using Python, Streamlit, OpenAI, SQLite, and ChromaDB. It uses modular AI agents for eligibility verification, document validation, and policy-based query resolution, along with RAG using vector embeddings. The system automated approximately 75% of repetitive admission support requests.",
+
+    "avatar.*chat|d-id|avatar": "Mahul built Avatar Chat using Python, Streamlit, OpenAI GPT-3.5, and the D-ID API. It provides real-time avatar-based conversations and includes retry mechanisms, error handling, and asynchronous request management. Backend optimization reduced end-to-end latency by approximately 60%.",
+
+    "movie.*recommend|recommendation|lightfm": "Mahul built a Movie Recommender System using Python, LightFM, Streamlit, and Scikit-learn. It combines collaborative and content-based filtering and uses hybrid recommendation strategies to improve relevance and mitigate cold-start problems.",
+
+    "api|rest|restful|microservice": "Mahul has experience building and integrating REST APIs. His work includes request validation, pagination, filtering, error handling, asynchronous processing, third-party API integrations, and cross-product microservices-based integrations.",
+
+    "database|postgres|postgresql|mysql|mongodb|sqlite|sql.*server": "Mahul has worked with PostgreSQL, SQL Server, MySQL, MongoDB, and SQLite.",
+
+    "cloud|azure|devops|docker|ci.*cd|github.*actions": "Mahul's Cloud & DevOps skills include Azure, Azure Databricks, Docker, Git, GitHub Actions, and CI/CD.",
+
+    "performance|optimization|latency|faster": "Mahul has worked extensively on performance optimization. At Maersk, he improved data pipeline performance by approximately 35% through Spark optimization and migration to Delta Lake. His Avatar Chat project reduced end-to-end latency by approximately 60%.",
+
+    "100.*gb|large.*scale|big.*data|scale": "Mahul has professional experience processing more than 100 GB of operational data daily through Databricks-based pipelines covering shipment, vendor, and cost datasets.",
+
+    "hire|hiring|job|opportunity|opportunities|recruiter": "For professional opportunities, hiring inquiries, or collaboration, you can contact Mahul through the email listed on his portfolio: mahul2203@gmail.com."
+  },
+
+  "keywords": {
+    "resume|cv": "Mahul's resume is available on the portfolio website. You can also contact him at mahul2203@gmail.com to request a copy.",
+
+    "blog|blogs|posts": "The blog section is currently under construction. Check back later for updates.",
+
+    "contact|email": "You can contact Mahul at mahul2203@gmail.com.",
+
+    "project|projects": "Mahul's projects include an AI-powered student admission helpdesk, Avatar Chat, and a Movie Recommender System.",
+
+    "skill|skills": "Mahul's skills span backend development, data engineering, AI/ML, databases, cloud technologies, APIs, microservices, and software engineering practices.",
+
+    "experience": "Mahul currently works as an Associate Software Engineer at Maersk, focusing on backend systems, data engineering, APIs, and AI-powered workflows.",
+
+    "education|college|degree": "Mahul completed a B.Tech in Computer Science and Engineering at IEM Kolkata with a CGPA of 9.79/10.0.",
+
+    "maersk": "Mahul works as an Associate Software Engineer at Maersk in Bangalore.",
+
+    "java": "Java is one of Mahul's core programming languages, particularly for backend development and Spring Boot applications.",
+
+    "python": "Mahul uses Python for backend development, data engineering, AI applications, and machine learning projects.",
+
+    "ai|ml|machine-learning": "Mahul has experience building AI and machine-learning applications involving OpenAI, RAG, vector embeddings, AI agents, recommendation systems, and third-party AI APIs.",
+
+    "databricks|spark|pyspark": "Mahul has professional experience with Databricks, Delta Lake, Spark SQL, and PySpark for large-scale data processing.",
+
+    "api|apis": "Mahul has experience building REST APIs and integrating internal and third-party APIs.",
+
+    "github": "Mahul's GitHub profile is available through the GitHub link on his portfolio.",
+
+    "linkedin": "Mahul's LinkedIn profile is available through the LinkedIn link on his portfolio."
+  }
+}
