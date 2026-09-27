@@ -1,4 +1,2 @@
-Place your CV PDF in this folder and name it exactly: Mahul_Gupta_CV.pdf
+The site already links to `https://drive.google.com/file/d/1go5yLgoMOwTJs1iHQkjJ5SA4gnH3ZUN4/view?usp=sharing` from the hero section.
 
-The site already links to `cv/Mahul_Gupta_CV.pdf` from the hero section.
-If you'd like a different filename, update the link in index.html accordingly.
